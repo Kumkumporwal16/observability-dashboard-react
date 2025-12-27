@@ -1,16 +1,29 @@
-# React + Vite
+# Observability Dashboard (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based observability dashboard that visualizes system-like metrics using live public APIs.  
+This project demonstrates frontend concepts such as reusable components, API integration, state management, and real-time UI updates.
 
-Currently, two official plugins are available:
+## 🔧 Tech Stack
+- React.js
+- JavaScript (ES6)
+- Bootstrap
+- Vite
+- Public API (Open-Meteo)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📊 Features
+- Displays system-style metrics (CPU, Memory, Network)
+- Uses live public API data
+- Auto-refreshes data periodically
+- Reusable React components
+- Clean, responsive UI
+- Service status indicators
 
-## React Compiler
+## 🌐 How It Works
+- Fetches live data from a public API
+- Maps API response into observability-style metrics
+- Updates UI dynamically using React hooks
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ▶️ Run Locally
+```bash
+npm install
+npm run dev
