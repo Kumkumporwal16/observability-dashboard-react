@@ -1,0 +1,12 @@
+{
+  "metrics": {
+    "cpu": 45,
+    "memory": 68,
+    "network": 120
+  },
+  "services": [
+    { "name": "Auth Service", "status": "Online" },
+    { "name": "API Gateway", "status": "Online" },
+    { "name": "Database", "status": "Offline" }
+  ]
+}
